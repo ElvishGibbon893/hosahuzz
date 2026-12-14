@@ -23,21 +23,21 @@ const events = [
 
 export default function Events() {
     return (
-        <main className="min-h-screen bg-[#f8f9fc] text-slate-900">
-            <header className="border-b border-slate-200 bg-white">
+        <main className="min-h-screen bg-[#F7F5F0] text-[#172B49]">
+            <header className="bg-[#172B49] text-white">
                 <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
                     <Link href="/" className="text-2xl font-bold tracking-tight">
-                        Hosa<span className="text-indigo-600">Huzz</span>
+                        Hosa<span className="text-[#FF5252]">Huzz</span>
                     </Link>
 
-                    <Link href="/" className="text-sm text-slate-600 hover:text-indigo-600">
+                    <Link href="/" className="text-sm text-white hover:text-[#FF5252]">
                         Back to Home
                     </Link>
                 </nav>
             </header>
 
             <section className="mx-auto max-w-6xl px-6 py-16">
-                <h1 className="text-4xl font-bold tracking-tight">
+                <h1 className="text-4xl font-bold tracking-tight text-[#800020]">
                     Choose your event
                 </h1>
 
@@ -49,13 +49,13 @@ export default function Events() {
                     {events.map((event) => (
                         <article
                             key={event.id}
-                            className="flex flex-col rounded-xl border border-slate-200 bg-white p-6"
+                            className="flex flex-col rounded-xl border border-[#DDD8D0] bg-white p-6"
                         >
-                            <span className="text-sm font-medium text-indigo-600">
+                            <span className="text-sm font-medium text-[#800020]">
                                 {event.available ? "In development" : "Coming soon"}
                             </span>
 
-                            <h2 className="mt-4 text-xl font-bold">
+                            <h2 className="mt-4 text-xl font-bold text-[#800020]">
                                 {event.name}
                             </h2>
 
@@ -65,7 +65,7 @@ export default function Events() {
 
                             <button
                                 disabled
-                                className="mt-auto rounded-lg bg-slate-100 px-4 py-3 text-sm font-medium text-slate-500"
+                                className="mt-auto rounded-lg bg-[#F0EAE4] px-4 py-3 text-sm font-medium text-slate-500"
                             >
                                 {event.available ? "Opening soon" : "Coming soon"}
                             </button>

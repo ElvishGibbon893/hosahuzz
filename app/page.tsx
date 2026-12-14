@@ -19,16 +19,16 @@ const features = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#f8f9fc] text-slate-900">
-      <header className="border-b border-slate-200 bg-white">
+    <main className="min-h-screen bg-[#F7F5F0] text-[#172B49]">
+      <header className="bg-[#172B49] text-white">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
           <h1 className="text-2xl font-bold tracking-tight">
-            Hosa<span className="text-indigo-600">Huzz</span>
+            Hosa<span className="text-[#FF5252]">Huzz</span>
           </h1>
 
           <a
-            href="#features"
-            className="rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-indigo-700"
+            href="/events"
+            className="rounded-lg bg-[#800020] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#600018]"
             >
 
               Get started
@@ -37,7 +37,7 @@ export default function Home() {
       </header>
 
       <section className="mx-auto max-w-6xl px-6 py-24">
-        <p className="mb-4 font-medium text-indigo-600">
+        <p className="mb-4 font-medium text-[#800020]">
           Made for HOSA competitors
         </p>
 
@@ -52,8 +52,8 @@ export default function Home() {
         </p>
 
         <a
-          href="#features"
-          className="mt-6 inline-block rounded-lg bg-indigo-600 px-6 py-3 font-medium text-white hover:bg-indigo-700"
+          href="/events"
+          className="mt-6 inline-block rounded-lg bg-[#800020] px-6 py-3 font-medium text-white hover:bg-[#600018]"
           >
             Explore HosaHuzz
           </a>
@@ -68,7 +68,7 @@ export default function Home() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="rounded-xl border border-slate-200 bg-white p-6"
+              className="rounded-xl border border-[#DDD8D0] bg-white p-6"
               >
                 <h3 className="text-lg font-semibold">{feature.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-slate-600">
@@ -79,7 +79,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="border-t border-slate-200 py-8 text-center text-sm text-slate-500">
+      <footer className="border-t border-[#DDD8D0] py-8 text-center text-sm text-slate-500">
         HosaHuzz is an independent study platform.
       </footer>
     </main>
